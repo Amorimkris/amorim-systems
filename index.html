@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amorim Systems — Tecnologia Premium | Sites, Apps & IA</title>
+  <meta name="description" content="Amorim Systems: desenvolvimento de sites premium, aplicativos, inteligência artificial, automações e sistemas personalizados. Tecnologia de outro nível para sua empresa." />
+  <meta name="keywords" content="desenvolvimento de sites, aplicativos, inteligência artificial, automações, sistemas web, agência digital premium, Amorim Systems" />
+  <meta property="og:title" content="Amorim Systems — Tecnologia Premium" />
+  <meta property="og:description" content="Sites, apps e IA que transformam empresas em referências digitais." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0066ff" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loading-screen">
+  <div class="loading-grid"></div>
+  <div class="loading-logo">AMORIM <span>SYSTEMS</span></div>
+  <div class="loading-bar-container">
+    <div class="loading-bar"></div>
+  </div>
+  <div class="loading-text">INICIALIZANDO SISTEMA...</div>
+</div>
+
+<!-- CANVAS -->
+<canvas id="canvas-bg"></canvas>
+<div class="grid-overlay"></div>
+<div class="noise-overlay"></div>
+
+<!-- CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- FLOATING WHATSAPP -->
+<a id="whatsapp-float"
+   href="https://wa.me/5564992809321?text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20da%20Amorim%20Systems%20e%20gostaria%20de%20solicitar%20um%20projeto."
+   target="_blank" rel="noopener"
+   aria-label="WhatsApp">💬</a>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu">
+  <button class="mobile-close">✕</button>
+  <a href="#hero">Início</a>
+  <a href="#about">Sobre</a>
+  <a href="#services">Serviços</a>
+  <a href="#ai-section">IA & Futuro</a>
+  <a href="#portfolio">Portfólio</a>
+  <a href="#contact">Contato</a>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">AMORIM <span class="accent">SYSTEMS</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">Sobre</a></li>
+    <li><a href="#services">Serviços</a></li>
+    <li><a href="#ai-section">IA & Futuro</a></li>
+    <li><a href="#portfolio">Portfólio</a></li>
+    <li><a href="#process">Processo</a></li>
+    <li><a href="#contact" class="nav-cta">Solicitar Projeto</a></li>
+  </ul>
+  <button class="nav-hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<main>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section id="hero">
+  <div class="hero-bg-glow"></div>
+  <div class="hero-bg-glow-2"></div>
+
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="hero-badge">
+        <span class="dot"></span>
+        AMORIM SYSTEMS — TECNOLOGIA PREMIUM
+      </div>
+
+      <h1 class="hero-title">
+        <span class="line-1">Transformamos empresas em</span>
+        <span class="line-2">referências digitais.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Desenvolvemos <span id="typewriter-text" class="typewriter" style="color:var(--cyan)">Sites Premium</span>
+        que geram autoridade, atraem clientes premium e impulsionam resultados reais.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary" id="hero-cta-1">🚀 Solicitar Projeto</a>
+        <a href="https://wa.me/5564992809321?text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20da%20Amorim%20Systems%20e%20gostaria%20de%20solicitar%20um%20projeto."
+           class="btn btn-outline" target="_blank" rel="noopener" id="hero-cta-2">💬 Falar no WhatsApp</a>
+        <a href="#services" class="btn btn-ghost" id="hero-cta-3">⚡ Ver Soluções</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="number" data-counter="150" data-suffix="+">0+</span>
+          <span class="label">Projetos Entregues</span>
+        </div>
+        <div class="hero-stat">
+          <span class="number" data-counter="98" data-suffix="%">0%</span>
+          <span class="label">Satisfação</span>
+        </div>
+        <div class="hero-stat">
+          <span class="number" data-counter="5" data-suffix=" Anos">0</span>
+          <span class="label">de Mercado</span>
+        </div>
+        <div class="hero-stat">
+          <span class="number" data-counter="24" data-suffix="/7">0</span>
+          <span class="label">Suporte</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ ABOUT ═══════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-visual">
+        <div class="about-card-main scanline-container">
+          <div class="about-corner tl"></div>
+          <div class="about-corner tr"></div>
+          <div class="about-corner bl"></div>
+          <div class="about-corner br"></div>
+          <div class="data-stream-bg"></div>
+
+          <div class="about-logo-display">
+            AMORIM<span>.</span>
+          </div>
+          <div class="about-tag">SOFTWARE HOUSE PREMIUM — EST. 2019</div>
+
+          <svg width="200" height="100" viewBox="0 0 200 100" style="opacity:0.2;" aria-hidden="true">
+            <circle cx="20" cy="50" r="5" fill="#00d4ff"/>
+            <circle cx="100" cy="10" r="5" fill="#0066ff"/>
+            <circle cx="100" cy="90" r="5" fill="#7c3aed"/>
+            <circle cx="180" cy="50" r="5" fill="#00d4ff"/>
+            <line x1="20" y1="50" x2="100" y2="10" stroke="#00d4ff" stroke-width="1" class="neural-line" />
+            <line x1="20" y1="50" x2="100" y2="90" stroke="#7c3aed" stroke-width="1" class="neural-line" style="animation-delay:0.5s"/>
+            <line x1="100" y1="10" x2="180" y2="50" stroke="#0066ff" stroke-width="1" class="neural-line" style="animation-delay:1s"/>
+            <line x1="100" y1="90" x2="180" y2="50" stroke="#7c3aed" stroke-width="1" class="neural-line" style="animation-delay:1.5s"/>
+          </svg>
+        </div>
+
+        <div class="about-floating-badge top-right">🏆 +150 Projetos Entregues</div>
+        <div class="about-floating-badge bottom-left">🌍 Atendemos o Brasil todo</div>
+      </div>
+
+      <div>
+        <div class="section-label reveal">SOBRE NÓS</div>
+        <h2 class="section-title reveal reveal-delay-1">
+          Uma empresa de <span class="gradient-text">tecnologia avançada</span>
+        </h2>
+        <p class="section-desc reveal reveal-delay-2" style="max-width:100%;margin-bottom:24px">
+          A <strong style="color:var(--white)">Amorim Systems</strong> é uma software house premium especializada em criar soluções digitais
+          que transformam empresas. Desde sites de alto impacto até sistemas de IA complexos, entregamos tecnologia
+          de ponta com design que impressiona e resultados que convertem.
+        </p>
+
+        <div class="mission-box reveal reveal-delay-3">
+          <div class="mission-label">Nossa Missão</div>
+          <p class="mission-text">
+            "Ajudar empresas a crescerem através de tecnologia premium, design inovador
+            e experiências digitais que transformam visitantes em clientes fiéis."
+          </p>
+        </div>
+
+        <div class="about-stats-grid reveal reveal-delay-4">
+          <div class="about-stat-card">
+            <span class="num" data-counter="150" data-suffix="+">0+</span>
+            <span class="lbl">Projetos Entregues</span>
+          </div>
+          <div class="about-stat-card">
+            <span class="num" data-counter="98" data-suffix="%">0%</span>
+            <span class="lbl">Clientes Satisfeitos</span>
+          </div>
+          <div class="about-stat-card">
+            <span class="num" data-counter="5" data-suffix=" anos">0</span>
+            <span class="lbl">de Mercado</span>
+          </div>
+          <div class="about-stat-card">
+            <span class="num" data-counter="24" data-suffix="/7">0</span>
+            <span class="lbl">Suporte Ativo</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="tech-line"></div></div>
+
+<!-- ═══════════════ SERVICES ═══════════════ -->
+<section id="services">
+  <div class="container">
+    <div class="services-header">
+      <div class="section-label reveal" style="justify-content:center">NOSSAS SOLUÇÕES</div>
+      <h2 class="section-title reveal reveal-delay-1">
+        Tudo que sua empresa precisa para <span class="gradient-text">dominar o digital</span>
+      </h2>
+      <p class="section-desc reveal reveal-delay-2">
+        Soluções tecnológicas premium para empresas que querem se destacar no mercado.
+      </p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card holo-shine reveal reveal-delay-1" id="srv-sites">
+        <div class="service-icon">🌐</div>
+        <div class="service-title">SITES PROFISSIONAIS</div>
+        <p class="service-desc">Sites premium com design exclusivo, performance máxima e experiência que converte visitantes em clientes.</p>
+        <span class="service-tag">A partir de R$990</span>
+      </div>
+
+      <div class="service-card holo-shine reveal reveal-delay-2" id="srv-apps">
+        <div class="service-icon">📱</div>
+        <div class="service-title">APLICATIVOS</div>
+        <p class="service-desc">Apps nativos e híbridos para iOS e Android com interfaces modernas e funcionalidades avançadas.</p>
+        <span class="service-tag">iOS & Android</span>
+      </div>
+
+      <div class="service-card holo-shine reveal reveal-delay-3" id="srv-ai">
+        <div class="service-icon">🤖</div>
+        <div class="service-title">INTELIGÊNCIA ARTIFICIAL</div>
+        <p class="service-desc">Chatbots, automação inteligente, análise de dados e agentes autônomos customizados para seu negócio.</p>
+        <span class="service-tag">Tecnologia de Ponta</span>
+      </div>
+
+      <div class="service-card holo-shine reveal reveal-delay-4" id="srv-sistemas">
+        <div class="service-icon">⚙️</div>
+        <div class="service-title">SISTEMAS WEB</div>
+        <p class="service-desc">ERPs, CRMs e plataformas web completas desenvolvidas com tecnologias modernas e altamente escaláveis.</p>
+        <span class="service-tag">Enterprise</span>
+      </div>
+
+      <div class="service-card holo-shine reveal reveal-delay-1" id="srv-auto">
+        <div class="service-icon">⚡</div>
+        <div class="service-title">AUTOMAÇÕES</div>
+        <p class="service-desc">Automatize processos repetitivos, integrações entre plataformas e fluxos de trabalho completos.</p>
+        <span class="service-tag">Eficiência Máxima</span>
+      </div>
+
+      <div class="service-card holo-shine reveal reveal-delay-2" id="srv-landing">
+        <div class="service-icon">🎯</div>
+        <div class="service-title">LANDING PAGES</div>
+        <p class="service-desc">Páginas de alta conversão otimizadas para captar leads e vender produtos e serviços online.</p>
+        <span class="service-tag">Alta Conversão</span>
+      </div>
+
+      <div class="service-card holo-shine reveal reveal-delay-3" id="srv-emp">
+        <div class="service-icon">🏢</div>
+        <div class="service-title">SOLUÇÕES EMPRESARIAIS</div>
+        <p class="service-desc">Projetos completos para empresas de médio e grande porte com suporte e manutenção dedicados.</p>
+        <span class="service-tag">Premium</span>
+      </div>
+
+      <div class="service-card holo-shine reveal reveal-delay-4" id="srv-brand">
+        <div class="service-icon">✨</div>
+        <div class="service-title">BRANDING DIGITAL</div>
+        <p class="service-desc">Identidade visual completa, design de marca e estratégia de posicionamento digital premium.</p>
+        <span class="service-tag">Identidade Premium</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ EXPERIENCE ═══════════════ -->
+<section id="experience">
+  <div class="container">
+    <div class="experience-grid">
+
+      <div class="dashboard-preview reveal">
+        <div class="dashboard-card main scanline-container">
+          <div class="dash-header">
+            <span class="dash-title">PERFORMANCE DASHBOARD</span>
+            <div class="dash-dots">
+              <div class="dash-dot red"></div>
+              <div class="dash-dot yellow"></div>
+              <div class="dash-dot green"></div>
+            </div>
+          </div>
+
+          <div class="dash-metric">
+            <span class="dash-metric-label">Performance</span>
+            <div class="dash-bar-container"><div class="dash-bar" style="width:97%"></div></div>
+            <span class="dash-metric-value">97%</span>
+          </div>
+
+          <div class="dash-metric">
+            <span class="dash-metric-label">SEO Score</span>
+            <div class="dash-bar-container"><div class="dash-bar" style="width:94%"></div></div>
+            <span class="dash-metric-value">94/100</span>
+          </div>
+
+          <div class="dash-metric">
+            <span class="dash-metric-label">Segurança</span>
+            <div class="dash-bar-container"><div class="dash-bar" style="width:100%"></div></div>
+            <span class="dash-metric-value">SSL A+</span>
+          </div>
+
+          <div class="dash-metric">
+            <span class="dash-metric-label">Uptime</span>
+            <div class="dash-bar-container"><div class="dash-bar" style="width:99.9%"></div></div>
+            <span class="dash-metric-value">99.9%</span>
+          </div>
+
+          <div class="dash-chart">
+            <div class="chart-bar" style="height:35%;--i:0"></div>
+            <div class="chart-bar" style="height:50%;--i:1"></div>
+            <div class="chart-bar" style="height:42%;--i:2"></div>
+            <div class="chart-bar" style="height:68%;--i:3"></div>
+            <div class="chart-bar" style="height:55%;--i:4"></div>
+            <div class="chart-bar" style="height:82%;--i:5"></div>
+            <div class="chart-bar" style="height:70%;--i:6"></div>
+            <div class="chart-bar" style="height:90%;--i:7"></div>
+            <div class="chart-bar" style="height:78%;--i:8"></div>
+            <div class="chart-bar" style="height:100%;--i:9"></div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="section-label reveal">EXPERIÊNCIA PREMIUM</div>
+        <h2 class="section-title reveal reveal-delay-1">
+          Tecnologia que <span class="gradient-text">impulsiona resultados</span>
+        </h2>
+
+        <div class="experience-features">
+          <div class="exp-feature reveal reveal-delay-2">
+            <div class="exp-icon">🚀</div>
+            <div class="exp-content">
+              <h4>PERFORMANCE EXTREMA</h4>
+              <p>Sites ultrarrápidos com 95+ no Google PageSpeed. Melhor ranqueamento, mais conversões e menos abandono.</p>
+            </div>
+          </div>
+
+          <div class="exp-feature reveal reveal-delay-3">
+            <div class="exp-icon">🔒</div>
+            <div class="exp-content">
+              <h4>SEGURANÇA TOTAL</h4>
+              <p>SSL, proteção contra ataques, backups automáticos e conformidade com LGPD. Seu negócio sempre protegido.</p>
+            </div>
+          </div>
+
+          <div class="exp-feature reveal reveal-delay-4">
+            <div class="exp-icon">📊</div>
+            <div class="exp-content">
+              <h4>SEO & ANALYTICS</h4>
+              <p>Otimização técnica completa e rastreamento de dados para máximo crescimento orgânico.</p>
+            </div>
+          </div>
+
+          <div class="exp-feature reveal reveal-delay-5">
+            <div class="exp-icon">♾️</div>
+            <div class="exp-content">
+              <h4>ESCALABILIDADE</h4>
+              <p>Infraestrutura cloud que cresce junto com o seu negócio. Do pequeno ao grande projeto.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ AI SECTION ═══════════════ -->
+<section id="ai-section">
+  <div class="ai-bg-glow"></div>
+  <div class="container">
+    <div class="ai-content">
+      <div class="section-label reveal" style="justify-content:center">IA & FUTURO</div>
+      <h2 class="section-title reveal reveal-delay-1" style="text-align:center;margin:0 auto 20px">
+        O futuro é <span class="gradient-text">inteligente</span>
+      </h2>
+      <p class="section-desc reveal reveal-delay-2" style="margin:0 auto;text-align:center">
+        Integramos inteligência artificial em cada projeto para automatizar, personalizar
+        e gerar vantagem competitiva real para o seu negócio.
+      </p>
+    </div>
+
+    <div class="ai-cards">
+      <div class="ai-card glass-card reveal reveal-delay-1" id="ai-agentes">
+        <span class="ai-card-icon">🧠</span>
+        <h3>AGENTES DE IA</h3>
+        <p>Agentes autônomos que executam tarefas complexas, atendem clientes 24/7 e tomam decisões inteligentes baseadas em dados.</p>
+      </div>
+
+      <div class="ai-card glass-card reveal reveal-delay-2" id="ai-automacao">
+        <span class="ai-card-icon">⚡</span>
+        <h3>AUTOMAÇÃO INTELIGENTE</h3>
+        <p>Fluxos de trabalho automatizados com IA que reduzem custos operacionais e eliminam erros humanos nos processos.</p>
+      </div>
+
+      <div class="ai-card glass-card reveal reveal-delay-3" id="ai-intel">
+        <span class="ai-card-icon">📡</span>
+        <h3>INTELIGÊNCIA EMPRESARIAL</h3>
+        <p>Análise preditiva de dados, insights em tempo real e sistemas que aprendem e se adaptam continuamente.</p>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:60px" class="reveal">
+      <a id="ai-cta-btn" href="#contact" class="btn btn-primary">🤖 Quero IA no Meu Negócio</a>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="tech-line"></div></div>
+
+<!-- ═══════════════ PORTFOLIO ═══════════════ -->
+<section id="portfolio">
+  <div class="container">
+    <div class="portfolio-header">
+      <div class="section-label reveal" style="justify-content:center">PORTFÓLIO</div>
+      <h2 class="section-title reveal reveal-delay-1">
+        Projetos que <span class="gradient-text">impressionam</span>
+      </h2>
+      <p class="section-desc reveal reveal-delay-2">
+        Uma seleção de projetos premium que mostram nossa capacidade de execução.
+      </p>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <div class="portfolio-card reveal reveal-delay-1" id="p-nexus">
+        <div class="portfolio-image" style="background:linear-gradient(135deg,#000814,#0a1628)">
+          <svg width="220" height="150" viewBox="0 0 220 150" aria-hidden="true">
+            <rect x="10" y="10" width="200" height="130" rx="8" fill="rgba(0,102,255,0.08)" stroke="rgba(0,212,255,0.3)" stroke-width="1"/>
+            <rect x="18" y="18" width="90" height="8" rx="3" fill="rgba(0,212,255,0.4)"/>
+            <rect x="18" y="32" width="130" height="5" rx="2" fill="rgba(255,255,255,0.1)"/>
+            <rect x="18" y="50" width="55" height="60" rx="5" fill="rgba(0,102,255,0.2)" stroke="rgba(0,102,255,0.4)" stroke-width="1"/>
+            <rect x="82" y="50" width="55" height="60" rx="5" fill="rgba(0,212,255,0.1)" stroke="rgba(0,212,255,0.3)" stroke-width="1"/>
+            <rect x="146" y="50" width="55" height="60" rx="5" fill="rgba(124,58,237,0.15)" stroke="rgba(124,58,237,0.3)" stroke-width="1"/>
+            <rect x="18" y="125" width="184" height="8" rx="2" fill="rgba(0,102,255,0.15)"/>
+          </svg>
+          <div class="portfolio-overlay"><div class="portfolio-view-btn">Ver Projeto</div></div>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-tags">
+            <span class="portfolio-tag">React</span>
+            <span class="portfolio-tag">IA</span>
+            <span class="portfolio-tag">SaaS</span>
+          </div>
+          <div class="portfolio-title">NexusAI — Plataforma SaaS</div>
+          <p class="portfolio-desc">Dashboard empresarial com IA integrada, análise preditiva e relatórios em tempo real.</p>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal reveal-delay-2" id="p-luxe">
+        <div class="portfolio-image" style="background:linear-gradient(135deg,#0f0014,#1a0028)">
+          <svg width="220" height="150" viewBox="0 0 220 150" aria-hidden="true">
+            <rect x="10" y="10" width="200" height="130" rx="8" fill="rgba(124,58,237,0.08)" stroke="rgba(124,58,237,0.3)" stroke-width="1"/>
+            <circle cx="110" cy="65" r="35" fill="none" stroke="rgba(124,58,237,0.3)" stroke-width="1"/>
+            <circle cx="110" cy="65" r="20" fill="rgba(124,58,237,0.3)"/>
+            <text x="110" y="69" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-size="12">LX</text>
+            <rect x="30" y="115" width="160" height="14" rx="5" fill="rgba(124,58,237,0.2)" stroke="rgba(124,58,237,0.3)" stroke-width="1"/>
+          </svg>
+          <div class="portfolio-overlay"><div class="portfolio-view-btn">Ver Projeto</div></div>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-tags">
+            <span class="portfolio-tag">E-commerce</span>
+            <span class="portfolio-tag">Premium</span>
+          </div>
+          <div class="portfolio-title">Luxe Store — E-commerce Premium</div>
+          <p class="portfolio-desc">Loja online de luxo com experiência imersiva e pagamentos integrados.</p>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal reveal-delay-3" id="p-med">
+        <div class="portfolio-image" style="background:linear-gradient(135deg,#000814,#001428)">
+          <svg width="220" height="150" viewBox="0 0 220 150" aria-hidden="true">
+            <rect x="10" y="10" width="200" height="130" rx="8" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.25)" stroke-width="1"/>
+            <rect x="18" y="18" width="184" height="26" rx="5" fill="rgba(0,102,255,0.15)"/>
+            <rect x="26" y="24" width="50" height="13" rx="3" fill="rgba(0,212,255,0.35)"/>
+            <rect x="18" y="52" width="86" height="76" rx="5" fill="rgba(0,102,255,0.1)" stroke="rgba(0,102,255,0.2)" stroke-width="1"/>
+            <rect x="112" y="52" width="90" height="35" rx="5" fill="rgba(0,212,255,0.08)" stroke="rgba(0,212,255,0.2)" stroke-width="1"/>
+            <rect x="112" y="93" width="90" height="35" rx="5" fill="rgba(0,212,255,0.06)" stroke="rgba(0,212,255,0.15)" stroke-width="1"/>
+            <polyline points="24,90 36,90 50,72 64,108 76,90 90,90 100,90" fill="none" stroke="rgba(0,212,255,0.9)" stroke-width="1.5"/>
+          </svg>
+          <div class="portfolio-overlay"><div class="portfolio-view-btn">Ver Projeto</div></div>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-tags">
+            <span class="portfolio-tag">App</span>
+            <span class="portfolio-tag">Saúde</span>
+            <span class="portfolio-tag">IoT</span>
+          </div>
+          <div class="portfolio-title">MedFlex — App de Saúde</div>
+          <p class="portfolio-desc">App de telemedicina com IA diagnóstica e integração com wearables.</p>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal reveal-delay-1" id="p-autoflow">
+        <div class="portfolio-image" style="background:linear-gradient(135deg,#001400,#000814)">
+          <svg width="220" height="150" viewBox="0 0 220 150" aria-hidden="true">
+            <rect x="10" y="10" width="200" height="130" rx="8" fill="rgba(0,200,100,0.03)" stroke="rgba(0,200,100,0.2)" stroke-width="1"/>
+            <circle cx="35" cy="75" r="18" fill="rgba(0,102,255,0.3)" stroke="rgba(0,212,255,0.5)" stroke-width="1"/>
+            <circle cx="110" cy="30" r="14" fill="rgba(0,102,255,0.2)" stroke="rgba(0,212,255,0.4)" stroke-width="1"/>
+            <circle cx="110" cy="120" r="14" fill="rgba(124,58,237,0.3)" stroke="rgba(124,58,237,0.5)" stroke-width="1"/>
+            <circle cx="185" cy="75" r="18" fill="rgba(0,212,255,0.3)" stroke="rgba(0,212,255,0.6)" stroke-width="1"/>
+            <line x1="52" y1="67" x2="96" y2="38" stroke="rgba(0,212,255,0.4)" stroke-width="1" stroke-dasharray="4,3"/>
+            <line x1="52" y1="83" x2="96" y2="112" stroke="rgba(124,58,237,0.4)" stroke-width="1" stroke-dasharray="4,3"/>
+            <line x1="124" y1="38" x2="168" y2="66" stroke="rgba(0,212,255,0.4)" stroke-width="1" stroke-dasharray="4,3"/>
+            <line x1="124" y1="112" x2="168" y2="84" stroke="rgba(124,58,237,0.4)" stroke-width="1" stroke-dasharray="4,3"/>
+          </svg>
+          <div class="portfolio-overlay"><div class="portfolio-view-btn">Ver Projeto</div></div>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-tags">
+            <span class="portfolio-tag">Automação</span>
+            <span class="portfolio-tag">RPA</span>
+            <span class="portfolio-tag">IA</span>
+          </div>
+          <div class="portfolio-title">AutoFlow — Automação Empresarial</div>
+          <p class="portfolio-desc">Sistema RPA com IA que reduziu 80% do trabalho manual em grandes empresas.</p>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal reveal-delay-2" id="p-orbita">
+        <div class="portfolio-image" style="background:linear-gradient(135deg,#100014,#000820)">
+          <svg width="220" height="150" viewBox="0 0 220 150" aria-hidden="true">
+            <rect x="10" y="10" width="200" height="130" rx="8" fill="rgba(124,58,237,0.04)" stroke="rgba(124,58,237,0.25)" stroke-width="1"/>
+            <circle cx="110" cy="75" r="48" fill="none" stroke="rgba(124,58,237,0.2)" stroke-width="1" stroke-dasharray="4,4"/>
+            <circle cx="110" cy="75" r="32" fill="none" stroke="rgba(0,102,255,0.2)" stroke-width="1"/>
+            <circle cx="110" cy="75" r="18" fill="rgba(124,58,237,0.3)"/>
+            <circle cx="110" cy="27" r="7" fill="rgba(0,212,255,0.9)"/>
+            <circle cx="152" cy="99" r="6" fill="rgba(124,58,237,0.9)"/>
+            <circle cx="74" cy="51" r="5" fill="rgba(0,102,255,0.9)"/>
+            <text x="110" y="79" text-anchor="middle" fill="white" font-size="8" font-weight="bold">ERP</text>
+          </svg>
+          <div class="portfolio-overlay"><div class="portfolio-view-btn">Ver Projeto</div></div>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-tags">
+            <span class="portfolio-tag">Sistema</span>
+            <span class="portfolio-tag">ERP</span>
+            <span class="portfolio-tag">Enterprise</span>
+          </div>
+          <div class="portfolio-title">Órbita ERP — Sistema Empresarial</div>
+          <p class="portfolio-desc">ERP completo com módulos financeiro, RH, estoque e CRM numa interface premium.</p>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal reveal-delay-3" id="p-brand">
+        <div class="portfolio-image" style="background:linear-gradient(135deg,#1a0a00,#000814)">
+          <svg width="220" height="150" viewBox="0 0 220 150" aria-hidden="true">
+            <rect x="10" y="10" width="200" height="130" rx="8" fill="rgba(255,80,0,0.04)" stroke="rgba(255,120,0,0.22)" stroke-width="1"/>
+            <circle cx="75" cy="65" r="28" fill="rgba(255,80,0,0.3)"/>
+            <circle cx="103" cy="65" r="28" fill="rgba(255,40,40,0.2)"/>
+            <rect x="135" y="35" width="65" height="10" rx="3" fill="rgba(255,255,255,0.18)"/>
+            <rect x="135" y="52" width="50" height="7" rx="2" fill="rgba(255,255,255,0.12)"/>
+            <rect x="135" y="65" width="58" height="7" rx="2" fill="rgba(255,255,255,0.09)"/>
+            <rect x="135" y="78" width="42" height="7" rx="2" fill="rgba(255,255,255,0.07)"/>
+            <rect x="24" y="110" width="170" height="10" rx="3" fill="rgba(255,120,0,0.15)"/>
+          </svg>
+          <div class="portfolio-overlay"><div class="portfolio-view-btn">Ver Projeto</div></div>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-tags">
+            <span class="portfolio-tag">Branding</span>
+            <span class="portfolio-tag">Design</span>
+          </div>
+          <div class="portfolio-title">BrandMax — Identidade Digital</div>
+          <p class="portfolio-desc">Rebranding completo de rede varejista com nova identidade visual e estratégia digital premiada.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CTA SECTION ═══════════════ -->
+<section id="cta-section">
+  <div class="container">
+    <div class="cta-box reveal">
+      <span class="cta-price">PROJETOS A PARTIR DE R$990</span>
+      <h2 class="cta-title">Pronto para transformar sua empresa?</h2>
+      <p class="cta-subtitle">
+        Entre em contato agora e receba uma proposta personalizada.<br/>
+        Nossa equipe está pronta para te atender.
+      </p>
+      <div class="cta-buttons">
+        <a id="cta-main" href="#contact" class="btn btn-primary">🚀 Solicitar Projeto</a>
+        <a id="cta-wpp"
+           href="https://wa.me/5564992809321?text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20da%20Amorim%20Systems%20e%20gostaria%20de%20solicitar%20um%20projeto."
+           class="btn btn-outline"
+           target="_blank" rel="noopener">💬 WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ PROCESS ═══════════════ -->
+<section id="process">
+  <div class="container">
+    <div class="process-header">
+      <div class="section-label reveal" style="justify-content:center">NOSSO PROCESSO</div>
+      <h2 class="section-title reveal reveal-delay-1">
+        Como transformamos sua <span class="gradient-text">visão em realidade</span>
+      </h2>
+    </div>
+
+    <div class="process-timeline">
+      <div class="process-line"></div>
+
+      <div class="process-step reveal">
+        <div class="process-step-content">
+          <span class="process-step-icon">🎯</span>
+          <div class="process-step-title">ESTRATÉGIA & BRIEFING</div>
+          <p class="process-step-desc">Entendemos seu negócio, público-alvo e objetivos para criar a estratégia digital ideal.</p>
+        </div>
+        <div class="process-step-number">01</div>
+        <div style="flex:1"></div>
+      </div>
+
+      <div class="process-step reveal">
+        <div style="flex:1"></div>
+        <div class="process-step-number">02</div>
+        <div class="process-step-content">
+          <span class="process-step-icon">📋</span>
+          <div class="process-step-title">PLANEJAMENTO</div>
+          <p class="process-step-desc">Definimos funcionalidades, tecnologias e cronograma detalhado de entrega.</p>
+        </div>
+      </div>
+
+      <div class="process-step reveal">
+        <div class="process-step-content">
+          <span class="process-step-icon">🎨</span>
+          <div class="process-step-title">DESIGN PREMIUM</div>
+          <p class="process-step-desc">Criamos interfaces exclusivas que impressionam do primeiro acesso.</p>
+        </div>
+        <div class="process-step-number">03</div>
+        <div style="flex:1"></div>
+      </div>
+
+      <div class="process-step reveal">
+        <div style="flex:1"></div>
+        <div class="process-step-number">04</div>
+        <div class="process-step-content">
+          <span class="process-step-icon">💻</span>
+          <div class="process-step-title">DESENVOLVIMENTO</div>
+          <p class="process-step-desc">Codificamos com as tecnologias mais modernas e escaláveis do mercado.</p>
+        </div>
+      </div>
+
+      <div class="process-step reveal">
+        <div class="process-step-content">
+          <span class="process-step-icon">🤖</span>
+          <div class="process-step-title">IA & AUTOMAÇÃO</div>
+          <p class="process-step-desc">Integramos inteligência artificial e automações que fazem seu negócio crescer sozinho.</p>
+        </div>
+        <div class="process-step-number">05</div>
+        <div style="flex:1"></div>
+      </div>
+
+      <div class="process-step reveal">
+        <div style="flex:1"></div>
+        <div class="process-step-number">06</div>
+        <div class="process-step-content">
+          <span class="process-step-icon">⚡</span>
+          <div class="process-step-title">OTIMIZAÇÃO & TESTES</div>
+          <p class="process-step-desc">Testamos e ajustamos cada detalhe para garantir performance máxima.</p>
+        </div>
+      </div>
+
+      <div class="process-step reveal">
+        <div class="process-step-content">
+          <span class="process-step-icon">🚀</span>
+          <div class="process-step-title">ENTREGA & SUPORTE</div>
+          <p class="process-step-desc">Lançamos e oferecemos suporte contínuo para o crescimento da sua presença digital.</p>
+        </div>
+        <div class="process-step-number">07</div>
+        <div style="flex:1"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+<section id="testimonials">
+  <div class="container">
+    <div class="testimonials-header">
+      <div class="section-label reveal" style="justify-content:center">DEPOIMENTOS</div>
+      <h2 class="section-title reveal reveal-delay-1">
+        O que nossos clientes <span class="gradient-text">dizem</span>
+      </h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card glass-card reveal reveal-delay-1" id="test-1">
+        <div class="testimonial-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p class="testimonial-text">"A Amorim Systems transformou completamente nossa presença digital. O site ficou absurdamente premium e as vendas cresceram 300% no primeiro mês."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">RC</div>
+          <div class="author-info">
+            <div class="name">Rafael Costa</div>
+            <div class="role">CEO — Costa Incorporações</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card glass-card reveal reveal-delay-2" id="test-2">
+        <div class="testimonial-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p class="testimonial-text">"Implementaram IA no nosso atendimento e reduziram os custos em 70%. Tecnologia de alto nível com um suporte incrível."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">AM</div>
+          <div class="author-info">
+            <div class="name">Ana Meireles</div>
+            <div class="role">Diretora — TechMed Solutions</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card glass-card reveal reveal-delay-3" id="test-3">
+        <div class="testimonial-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p class="testimonial-text">"Se o próprio site deles é assim, imagina os projetos que entregam. Resultado absurdo. Vale cada centavo investido."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">LF</div>
+          <div class="author-info">
+            <div class="name">Lucas Ferreira</div>
+            <div class="role">Fundador — Ferreira Digital</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card glass-card reveal reveal-delay-1" id="test-4">
+        <div class="testimonial-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p class="testimonial-text">"Nosso e-commerce foi de R$50k para R$400k mensais após a reformulação pela Amorim Systems. Equipe extraordinária."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">JS</div>
+          <div class="author-info">
+            <div class="name">Juliana Santos</div>
+            <div class="role">Diretora — Luxe Fashion Store</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card glass-card reveal reveal-delay-2" id="test-5">
+        <div class="testimonial-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p class="testimonial-text">"A automação implementada economiza 40 horas por semana no nosso processo logístico. Resultado real, tecnologia de ponta."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">MP</div>
+          <div class="author-info">
+            <div class="name">Marcos Pereira</div>
+            <div class="role">COO — LogFlex Brasil</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card glass-card reveal reveal-delay-3" id="test-6">
+        <div class="testimonial-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p class="testimonial-text">"Contratei para um app simples e recebi um produto de nível internacional. Design deslumbrante e suporte impecável."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">CB</div>
+          <div class="author-info">
+            <div class="name">Carolina Braga</div>
+            <div class="role">CEO — Wellness App</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FAQ ═══════════════ -->
+<section id="faq">
+  <div class="container">
+    <div class="faq-grid">
+
+      <div>
+        <div class="section-label reveal">DÚVIDAS FREQUENTES</div>
+        <h2 class="section-title reveal reveal-delay-1">
+          Tem <span class="gradient-text">dúvidas?</span><br/>Temos respostas.
+        </h2>
+        <p class="section-desc reveal reveal-delay-2">
+          Transparência é um dos nossos valores fundamentais. Aqui estão as perguntas mais comuns dos nossos clientes.
+        </p>
+        <div style="margin-top:40px" class="reveal reveal-delay-3">
+          <a id="faq-wpp-btn"
+             href="https://wa.me/5564992809321?text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20da%20Amorim%20Systems%20e%20gostaria%20de%20solicitar%20um%20projeto."
+             class="btn btn-primary"
+             target="_blank" rel="noopener">💬 Falar com Especialista</a>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item reveal reveal-delay-1" id="faq-item-1">
+          <button class="faq-question" id="faq-q-1" aria-expanded="false">
+            Qual o prazo médio de entrega dos projetos?
+            <span class="faq-arrow">▾</span>
+          </button>
+          <div class="faq-answer" id="faq-a-1">
+            <div class="faq-answer-inner">Sites simples levam de 7 a 15 dias. Projetos complexos de sistemas e apps, de 30 a 90 dias. Definimos cronograma claro antes de iniciar.</div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-2" id="faq-item-2">
+          <button class="faq-question" id="faq-q-2" aria-expanded="false">
+            Qual o investimento mínimo para um projeto?
+            <span class="faq-arrow">▾</span>
+          </button>
+          <div class="faq-answer" id="faq-a-2">
+            <div class="faq-answer-inner">Landing pages a partir de R$990, sites completos de R$2.500, apps a partir de R$8.000 e sistemas de R$15.000. Parcelamos em até 12x.</div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-3" id="faq-item-3">
+          <button class="faq-question" id="faq-q-3" aria-expanded="false">
+            Vocês oferecem suporte após a entrega?
+            <span class="faq-arrow">▾</span>
+          </button>
+          <div class="faq-answer" id="faq-a-3">
+            <div class="faq-answer-inner">Sim! Garantia de 90 dias após entrega e planos de manutenção mensal disponíveis. Suporte 24/7 para emergências.</div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-4" id="faq-item-4">
+          <button class="faq-question" id="faq-q-4" aria-expanded="false">
+            Atendem clientes em todo o Brasil?
+            <span class="faq-arrow">▾</span>
+          </button>
+          <div class="faq-answer" id="faq-a-4">
+            <div class="faq-answer-inner">Sim, atendemos 100% remotamente todo o território nacional com ferramentas modernas de comunicação e gestão de projetos.</div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-5" id="faq-item-5">
+          <button class="faq-question" id="faq-q-5" aria-expanded="false">
+            Posso integrar IA ao meu sistema atual?
+            <span class="faq-arrow">▾</span>
+          </button>
+          <div class="faq-answer" id="faq-a-5">
+            <div class="faq-answer-inner">Absolutamente! Realizamos integrações de IA em sistemas existentes — chatbots, automações, análise de dados e agentes autônomos.</div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-6" id="faq-item-6">
+          <button class="faq-question" id="faq-q-6" aria-expanded="false">
+            Como funciona o processo de contratação?
+            <span class="faq-arrow">▾</span>
+          </button>
+          <div class="faq-answer" id="faq-a-6">
+            <div class="faq-answer-inner">É simples: contato inicial → reunião de briefing → proposta detalhada → contrato → início do projeto. Transparência e clareza em cada etapa.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CONTACT ═══════════════ -->
+<section id="contact">
+  <div class="contact-bg"></div>
+  <div class="container">
+
+    <div style="text-align:center;margin-bottom:60px">
+      <div class="section-label reveal" style="justify-content:center">FALE CONOSCO</div>
+      <h2 class="section-title reveal reveal-delay-1">
+        Vamos construir algo <span class="gradient-text">extraordinário juntos</span>
+      </h2>
+      <p class="section-desc reveal reveal-delay-2" style="margin:0 auto">
+        Preencha o formulário ou nos contate diretamente pelo WhatsApp ou Instagram.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <a id="contact-wpp"
+           href="https://wa.me/5564992809321?text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20da%20Amorim%20Systems%20e%20gostaria%20de%20solicitar%20um%20projeto."
+           class="contact-channel reveal reveal-delay-1"
+           target="_blank" rel="noopener">
+          <div class="contact-channel-icon whatsapp-icon">💬</div>
+          <div class="contact-channel-info">
+            <div class="label">WhatsApp</div>
+            <div class="value">+55 64 99280-9321</div>
+          </div>
+        </a>
+
+        <a id="contact-insta"
+           href="https://www.instagram.com/amorim_systems/"
+           class="contact-channel reveal reveal-delay-2"
+           target="_blank" rel="noopener">
+          <div class="contact-channel-icon instagram-icon">📸</div>
+          <div class="contact-channel-info">
+            <div class="label">Instagram</div>
+            <div class="value">@amorim_systems</div>
+          </div>
+        </a>
+
+        <div class="reveal reveal-delay-3" style="padding:28px;background:var(--bg-glass);border:1px solid var(--border);border-radius:var(--radius-md);backdrop-filter:blur(10px)">
+          <div style="font-family:var(--font-title);font-size:0.6rem;letter-spacing:0.3em;color:var(--cyan);text-transform:uppercase;margin-bottom:12px">HORÁRIO DE ATENDIMENTO</div>
+          <div style="font-size:0.9rem;color:var(--white-soft);line-height:2">
+            Segunda a Sexta: 08h às 20h<br/>
+            Sábado: 09h às 16h<br/>
+            <span style="color:var(--cyan)">Emergências: 24/7</span>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-4" style="padding:28px;background:linear-gradient(135deg,rgba(0,102,255,0.1),rgba(0,212,255,0.05));border:1px solid rgba(0,102,255,0.2);border-radius:var(--radius-md)">
+          <div style="font-family:var(--font-title);font-size:0.6rem;letter-spacing:0.3em;color:var(--cyan);text-transform:uppercase;margin-bottom:12px">NOSSO COMPROMISSO</div>
+          <div style="font-size:0.9rem;color:var(--white-soft);line-height:2">
+            🕐 Resposta em até 2 horas<br/>
+            📋 Proposta em até 24 horas<br/>
+            ✅ Atendimento personalizado
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form reveal reveal-delay-2">
+        <div class="form-title">SOLICITAR PROJETO</div>
+        <form id="contact-form" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label" for="f-name">Nome Completo *</label>
+              <input class="form-input" type="text" id="f-name" placeholder="Seu nome completo" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="f-company">Empresa</label>
+              <input class="form-input" type="text" id="f-company" placeholder="Nome da empresa" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="f-email">E-mail *</label>
+              <input class="form-input" type="email" id="f-email" placeholder="seu@email.com" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="f-phone">WhatsApp</label>
+              <input class="form-input" type="tel" id="f-phone" placeholder="(64) 99999-9999" />
+            </div>
+            <div class="form-group full">
+              <label class="form-label" for="f-service">Serviço Desejado *</label>
+              <select class="form-select" id="f-service" required>
+                <option value="" disabled selected>Selecione o serviço</option>
+                <option value="Site Profissional">🌐 Site Profissional</option>
+                <option value="Aplicativo Mobile">📱 Aplicativo Mobile</option>
+                <option value="Inteligência Artificial">🤖 Inteligência Artificial</option>
+                <option value="Sistema Web">⚙️ Sistema Web / ERP</option>
+                <option value="Automações">⚡ Automações</option>
+                <option value="Landing Page">🎯 Landing Page</option>
+                <option value="Branding Digital">✨ Branding Digital</option>
+                <option value="Pacote Completo">🚀 Pacote Completo</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label class="form-label" for="f-budget">Orçamento Estimado</label>
+              <select class="form-select" id="f-budget">
+                <option value="" disabled selected>Selecione o orçamento</option>
+                <option>Até R$2.000</option>
+                <option>R$2.000 - R$5.000</option>
+                <option>R$5.000 - R$15.000</option>
+                <option>R$15.000 - R$50.000</option>
+                <option>Acima de R$50.000</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label class="form-label" for="f-objective">Objetivo do Projeto</label>
+              <textarea class="form-textarea" id="f-objective" placeholder="Descreva brevemente o que você precisa e os resultados esperados..."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="form-submit" id="form-submit-btn">
+            🚀 SOLICITAR PROJETO AGORA
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <span class="footer-logo">AMORIM <span>SYSTEMS</span></span>
+        <p class="footer-tagline">
+          Tecnologia, inovação e design premium para empresas que querem dominar o mercado digital.
+        </p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/amorim_systems/"
+             class="footer-social" target="_blank" rel="noopener"
+             aria-label="Instagram">📸</a>
+          <a href="https://wa.me/5564992809321?text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20da%20Amorim%20Systems%20e%20gostaria%20de%20solicitar%20um%20projeto."
+             class="footer-social" target="_blank" rel="noopener"
+             aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Serviços</h4>
+        <ul class="footer-links">
+          <li><a href="#services">Sites Profissionais</a></li>
+          <li><a href="#services">Aplicativos</a></li>
+          <li><a href="#ai-section">Inteligência Artificial</a></li>
+          <li><a href="#services">Sistemas Web</a></li>
+          <li><a href="#services">Automações</a></li>
+          <li><a href="#services">Landing Pages</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <ul class="footer-links">
+          <li><a href="#about">Sobre Nós</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#process">Processo</a></li>
+          <li><a href="#testimonials">Depoimentos</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul class="footer-links">
+          <li><a href="https://wa.me/5564992809321?text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20da%20Amorim%20Systems%20e%20gostaria%20de%20solicitar%20um%20projeto." target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://www.instagram.com/amorim_systems/" target="_blank" rel="noopener">@amorim_systems</a></li>
+          <li><a href="#contact">Solicitar Projeto</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div>
+        <div class="footer-copy">Amorim Systems © 2026 — Todos os direitos reservados.</div>
+        <div class="footer-sub" style="margin-top:4px">Tecnologia premium para empresas que crescem.</div>
+      </div>
+      <div class="footer-sub">Desenvolvido com ♥ pela Amorim Systems</div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/particles.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

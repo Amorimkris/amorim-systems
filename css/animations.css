@@ -1,0 +1,221 @@
+/* ==========================================
+   AMORIM SYSTEMS — ANIMATIONS
+   ========================================== */
+
+@keyframes loadingPulse {
+  0%, 100% { opacity: 1; text-shadow: 0 0 30px rgba(0, 212, 255, 0.8); }
+  50% { opacity: 0.6; text-shadow: 0 0 10px rgba(0, 212, 255, 0.3); }
+}
+
+@keyframes gridShift {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(40px); }
+}
+
+@keyframes breathe {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.6; }
+  50% { transform: translate(-50%, -50%) scale(1.1); opacity: 1; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes floatBtn {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes logoPulse {
+  0%, 100% { text-shadow: 0 0 30px rgba(0, 212, 255, 0.6), 0 0 60px rgba(0, 102, 255, 0.3); }
+  50% { text-shadow: 0 0 50px rgba(0, 212, 255, 1), 0 0 100px rgba(0, 102, 255, 0.6); }
+}
+
+@keyframes badgePulse {
+  0%, 100% { box-shadow: 0 0 10px rgba(0, 102, 255, 0.2); }
+  50% { box-shadow: 0 0 20px rgba(0, 212, 255, 0.4); }
+}
+
+@keyframes dotBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+@keyframes barLoad {
+  from { transform: scaleX(0); transform-origin: left; }
+  to { transform: scaleX(1); transform-origin: left; }
+}
+
+@keyframes chartRise {
+  from { transform: scaleY(0); transform-origin: bottom; opacity: 0; }
+  to { transform: scaleY(1); transform-origin: bottom; opacity: 0.7; }
+}
+
+@keyframes rotateSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── HERO ANIMATIONS ── */
+.hero-badge { animation: fadeInUp 0.8s ease-out 0.3s both; }
+.hero-title { animation: fadeInUp 1s cubic-bezier(0.23, 1, 0.32, 1) 0.5s both; }
+.hero-subtitle { animation: fadeInUp 0.8s ease-out 0.8s both; }
+.hero-buttons { animation: fadeInUp 0.8s ease-out 1s both; }
+.hero-stats { animation: fadeInUp 0.8s ease-out 1.2s both; }
+
+/* ── COUNTER ── */
+@keyframes counterPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.counter-done { animation: counterPulse 0.4s ease-out; }
+
+/* ── LOADING FADE OUT ── */
+#loading-screen.fade-out {
+  animation: fadeOut 0.8s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+}
+
+@keyframes fadeOut {
+  to { opacity: 0; pointer-events: none; }
+}
+
+/* ── HOLO SHINE ── */
+.holo-shine { position: relative; overflow: hidden; }
+
+.holo-shine::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.06) 50%, transparent 60%);
+  transition: left 0.6s ease;
+  z-index: 1;
+}
+
+.holo-shine:hover::before { left: 100%; }
+
+/* ── SCANLINE ── */
+.scanline-container { position: relative; overflow: hidden; }
+
+.scanline-container::after {
+  content: '';
+  position: absolute;
+  left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(0, 212, 255, 0.4), transparent);
+  animation: scanInner 4s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes scanInner {
+  0% { top: -2px; }
+  100% { top: calc(100% + 2px); }
+}
+
+/* ── DATA STREAM BG ── */
+.data-stream-bg {
+  position: absolute;
+  inset: 0;
+  opacity: 0.03;
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 20px,
+    rgba(0, 212, 255, 0.5) 20px,
+    rgba(0, 212, 255, 0.5) 21px
+  );
+  background-size: 100% 40px;
+  animation: dataStreamMove 4s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes dataStreamMove {
+  0% { background-position: 0 0; }
+  100% { background-position: 0 40px; }
+}
+
+/* ── NEURAL LINE ── */
+.neural-line {
+  stroke-dasharray: 200;
+  stroke-dashoffset: 200;
+  animation: drawLine 2s ease-out forwards;
+}
+
+@keyframes drawLine {
+  to { stroke-dashoffset: 0; }
+}
+
+/* ── GLOW BORDER ── */
+.glow-border { position: relative; }
+
+.glow-border::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, var(--blue-neon), var(--cyan), #7c3aed, var(--blue-neon));
+  background-size: 300% 300%;
+  animation: borderRotate 4s ease infinite;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.glow-border:hover::before { opacity: 0.6; }
+
+@keyframes borderRotate {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ── TECH LINE ── */
+.tech-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+  opacity: 0.5;
+  margin: 60px 0;
+  position: relative;
+}
+
+.tech-line::before, .tech-line::after {
+  content: '';
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: var(--cyan);
+  border-radius: 50%;
+  top: -2px;
+  box-shadow: var(--glow-cyan);
+}
+
+.tech-line::before { left: 0; }
+.tech-line::after { right: 0; }
+
+/* ── TYPEWRITER ── */
+.typewriter::after {
+  content: '|';
+  color: var(--cyan);
+  animation: dotBlink 1s ease-in-out infinite;
+  margin-left: 2px;
+}
